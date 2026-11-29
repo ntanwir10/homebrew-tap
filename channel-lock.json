@@ -2,22 +2,22 @@
   "schemaVersion": "guardscan.channel-catalog.v1",
   "source": {
     "repository": "ntanwir10/GuardScan",
-    "version": "1.1.2",
-    "tag": "v1.1.2",
-    "commit": "4b8e6f946cf81b2ccad56d8e9a6276b4143a9d44",
-    "manifestUrl": "https://github.com/ntanwir10/GuardScan/releases/download/v1.1.2/release-manifest.json",
-    "manifestSha256": "a793f3e7841e28dcb0fcc38d2df30934671ba1c959f4d69356e04ba20b3c5a23"
+    "version": "1.2.0-rc.1",
+    "tag": "v1.2.0-rc.1",
+    "commit": "4aab564b4d7a11a67eb5af60fb05d57be3d1986f",
+    "manifestUrl": "https://github.com/ntanwir10/GuardScan/releases/download/v1.2.0-rc.1/release-manifest.json",
+    "manifestSha256": "1735290da588217531695df1db3ff6f7e7b59d65757e3b00b7da7363392c20d0"
   },
   "generator": {
     "repository": "ntanwir10/GuardScan",
-    "commit": "4b8e6f946cf81b2ccad56d8e9a6276b4143a9d44"
+    "commit": "4aab564b4d7a11a67eb5af60fb05d57be3d1986f"
   },
   "files": {
     "Formula/guardscan.rb": {
-      "sha256": "de88cd5b84d75f83c667b09b8c9d09d9e69c6cf92fad107f0f8a3738678fb9ee"
+      "sha256": "0ec7b0168e7c32d0336afaa51f0a4553ccda3ca77aabb18aa527945a758eaaed"
     },
     "bucket/guardscan.json": {
-      "sha256": "cd7d856d17b79cd0decd3b94b5647d176ee8aa53a168a20d4d7887bf0033c904"
+      "sha256": "2678136796d845eebf3882e40b567624c6a64fd28905daf67bc25afca4365b69"
     }
   }
 }

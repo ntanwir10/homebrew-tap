@@ -1,12 +1,12 @@
 {
-  "version": "1.1.2",
+  "version": "1.2.0-rc.1",
   "description": "Privacy-first code review and security scanning CLI",
   "homepage": "https://guardscancli.vercel.app",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ntanwir10/GuardScan/releases/download/v1.1.2/guardscan-1.1.2-windows-x64.zip",
-      "hash": "7030b2e5cee9542fb798764b165a65b285f2c8bf2e09dd32d0be67832e3813ca"
+      "url": "https://github.com/ntanwir10/GuardScan/releases/download/v1.2.0-rc.1/guardscan-1.2.0-rc.1-windows-x64.zip",
+      "hash": "183fcf7235abaa51ba721417f59f3a248d83f3549df8a730a4b39f6c4e436219"
     }
   },
   "bin": "guardscan.exe"

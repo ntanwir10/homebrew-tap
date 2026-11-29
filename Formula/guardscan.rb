@@ -4,18 +4,18 @@ class Guardscan < Formula
   homepage "https://guardscancli.vercel.app"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ntanwir10/GuardScan/releases/download/v1.1.2/guardscan-1.1.2-darwin-arm64.zip"
-      sha256 "0c73ec75d6b7b02f1f930aa265121369f05f64b20018330258d0eb8120d55392"
+      url "https://github.com/ntanwir10/GuardScan/releases/download/v1.2.0-rc.1/guardscan-1.2.0-rc.1-darwin-arm64.zip"
+      sha256 "faf1afa6bdddeeeae01b638116443d2f4754d0b51aa11dcdea50e1b2bea9b319"
     else
-      url "https://github.com/ntanwir10/GuardScan/releases/download/v1.1.2/guardscan-1.1.2-darwin-x64.zip"
-      sha256 "14a16b459a1aa8394628b27d7e7ce11326ca576b07733569783c67001cb96c04"
+      url "https://github.com/ntanwir10/GuardScan/releases/download/v1.2.0-rc.1/guardscan-1.2.0-rc.1-darwin-x64.zip"
+      sha256 "f981e52a8063fadcde57e8784a3e180071431487216a61555a1eb74a72668593"
     end
   elsif Hardware::CPU.arm?
-    url "https://github.com/ntanwir10/GuardScan/releases/download/v1.1.2/guardscan-1.1.2-linux-arm64-glibc.tar.gz"
-    sha256 "1caf849316c9e0de7c8d51d7eff24658d8ace613462734cb40e4186a941e77d8"
+    url "https://github.com/ntanwir10/GuardScan/releases/download/v1.2.0-rc.1/guardscan-1.2.0-rc.1-linux-arm64-glibc.tar.gz"
+    sha256 "7e19eee0f355129929a94c78c327719a5b4f7df2e69510b1a8fae941e83b8195"
   else
-    url "https://github.com/ntanwir10/GuardScan/releases/download/v1.1.2/guardscan-1.1.2-linux-x64-glibc.tar.gz"
-    sha256 "de2329f20c9fdd10a643313c90ad2b965cea2f14381bba6d60f51a95dd7d4cf0"
+    url "https://github.com/ntanwir10/GuardScan/releases/download/v1.2.0-rc.1/guardscan-1.2.0-rc.1-linux-x64-glibc.tar.gz"
+    sha256 "1b9508ed76cd2864c9449ed453c2a399b8ca5845378da92d1bdf3ccb01dbfe68"
   end
   license "MIT"
 
