@@ -1,12 +1,12 @@
 {
-  "version": "1.3.2",
+  "version": "1.4.0-rc.1",
   "description": "Catch leaked keys and risky AI agent config before you commit",
   "homepage": "https://guardscancli.vercel.app",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ntanwir10/GuardScan/releases/download/v1.3.2/guardscan-1.3.2-windows-x64.zip",
-      "hash": "c6ddeb00ddb5c166911fddd274513ca9a14e6485eb06d3c177f8ba4840b88e02"
+      "url": "https://github.com/ntanwir10/GuardScan/releases/download/v1.4.0-rc.1/guardscan-1.4.0-rc.1-windows-x64.zip",
+      "hash": "74b6541a5ae89e7289eef3a6c3162fd7a79a355110af4f4689cd35a132bce93d"
     }
   },
   "bin": "guardscan.exe"
